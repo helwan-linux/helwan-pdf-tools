@@ -1,4 +1,4 @@
-# Helwan PDF Tools — أدوات هلوان للـ PDF
+# Helwan PDF Tools — أدوات حلوان للـ PDF
 
 <p align="center"><img src="assets/icon-128.png" alt="Helwan PDF Tools icon" width="96"></p>
 
@@ -88,7 +88,7 @@ Originals are never modified: results are written to a temporary file first, the
 
 ## العربية
 
-**أدوات هلوان للـ PDF** برنامج **بدون إنترنت** للينكس وويندوز، بدعم **عربي حقيقي** و**OCR** و**تحويل المستندات** و**معاينة وترتيب مرئي للصفحات** وتحرير أساسي للمحتوى.
+**أدوات حلوان للـ PDF** برنامج **بدون إنترنت** للينكس وويندوز، بدعم **عربي حقيقي** و**OCR** و**تحويل المستندات** و**معاينة وترتيب مرئي للصفحات** وتحرير أساسي للمحتوى.
 
 ### أربع تبويبات
 - **الأدوات:** دمج (وقائمة دمج مرتبة)، تقسيم، استخراج وحذف صفحات، تدوير، عكس وإعادة ترتيب، N-Up، **قص الهوامش**، ضغط، فحص، معلومات، تشفير وفك تشفير.
@@ -108,7 +108,7 @@ Originals are never modified: results are written to a temporary file first, the
 - **المعاينة:** حتى 400 صفحة. مفيش سحب وإفلات من مدير الملفات.
 
 ### البرامج المساعدة (مجانية)
-**LibreOffice** (التحويل والعربي في الختم)، **poppler** (المعاينة والصور والنص وHTML وOCR)، **Tesseract** مع بيانات اللغات (OCR). لو برنامج ناقص بيظهر لك اسمه وطريقة تثبيته. أمر أرش/هلوان:
+**LibreOffice** (التحويل والعربي في الختم)، **poppler** (المعاينة والصور والنص وHTML وOCR)، **Tesseract** مع بيانات اللغات (OCR). لو برنامج ناقص بيظهر لك اسمه وطريقة تثبيته. أمر أرش/حلوان:
 `sudo pacman -S --needed libreoffice-fresh poppler tesseract tesseract-data-ara tesseract-data-eng noto-fonts-arabic`
 
 ### البناء والتثبيت

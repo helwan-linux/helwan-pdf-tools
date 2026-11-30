@@ -1,6 +1,6 @@
-pkgname=helwan-pdf-tools
+pkgname=hel-pdf-tools
 pkgver=0.1.0
-pkgrel=2
+pkgrel=1
 pkgdesc="Offline PDF toolkit with Arabic support, OCR, document conversion and page arranging"
 arch=('x86_64')
 url="https://github.com/helwan-linux/helwan-pdf-tools"
@@ -45,20 +45,34 @@ build() {
     -tags novulkan \
     -trimpath \
     -ldflags='-s -w' \
-    -o helwan-pdf-tools .
+    -o hel-pdf-tools .
 }
 
 package() {
   cd "$srcdir/helwan-pdf-tools"
 
-  install -Dm755 helwan-pdf-tools \
-    "$pkgdir/usr/bin/helwan-pdf-tools"
+  install -Dm755 \
+    hel-pdf-tools \
+    "$pkgdir/usr/bin/hel-pdf-tools"
 
-  install -Dm644 helwan-pdf-tools.desktop \
-    "$pkgdir/usr/share/applications/helwan-pdf-tools.desktop"
+  install -Dm644 /dev/stdin \
+    "$pkgdir/usr/share/applications/hel-pdf-tools.desktop" <<EOF
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Helwan PDF Tools
+Comment=PDF tools for merging, splitting, converting and editing PDF files
+Exec=/usr/bin/hel-pdf-tools %F
+Icon=hel-pdf-tools
+Terminal=false
+Categories=Office;Utility;Graphics;
+MimeType=application/pdf;
+StartupNotify=true
+EOF
 
   for size in 16 24 32 48 64 128 256 512 1024; do
-    install -Dm644 "assets/icon-${size}.png" \
-      "$pkgdir/usr/share/icons/hicolor/${size}x${size}/apps/helwan-pdf-tools.png"
+    install -Dm644 \
+      "assets/icon-${size}.png" \
+      "$pkgdir/usr/share/icons/hicolor/${size}x${size}/apps/hel-pdf-tools.png"
   done
 }

@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Helwan PDF Tools
+Name[ar]=أدوات هلوان للـ PDF
+GenericName=PDF Toolkit
+GenericName[ar]=أدوات PDF
+Comment=Merge, arrange, convert, OCR, edit, sign and protect PDF files offline
+Comment[ar]=دمج وترتيب وتحويل وOCR وتحرير وتوقيع وحماية ملفات PDF بدون إنترنت
+Exec=helwan-pdf-tools
+Icon=helwan-pdf-tools
+Terminal=false
+Categories=Office;Utility;
+Keywords=pdf;merge;split;compress;encrypt;watermark;ocr;convert;docx;arabic;
+StartupWMClass=helwan-pdf-tools

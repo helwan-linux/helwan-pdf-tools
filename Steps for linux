@@ -1,0 +1,8 @@
+sudo pacman -S --needed go base-devel pkgconf wayland libxkbcommon libx11 libxkbcommon-x11 libxcursor mesa vulkan-headers
+
+sudo pacman -S --needed libreoffice-fresh poppler tesseract tesseract-data-ara tesseract-data-eng noto-fonts-arabic xdg-desktop-portal xdg-desktop-portal-gtk
+
+cd helwan-pdf-tools
+./build-linux.sh
+
+
